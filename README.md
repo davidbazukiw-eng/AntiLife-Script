@@ -1,4 +1,4 @@
-# AntHaxx — Script Analysis
+# AntHaxx Script Analysis
 
 > **Status:** Leaked third-party executor script (not authored or endorsed here).
 > Target: Roblox *Ant Life*, PlaceId `2628115891`.
@@ -75,6 +75,4 @@ live multiplayer game.
 ---
 
 ## Risk Notes
-
-- The script's own header states that using it will result in a ban regardless.
-- **It is leaked code.**
+**It is leaked code.**
